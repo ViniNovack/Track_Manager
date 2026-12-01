@@ -457,14 +457,14 @@ O histórico de commits conta como o banco foi amadurecendo ao longo do semestre
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/CarolinaFariaCassaro">
-        <img src="https://github.com/CarolinaFariaCassaro.png" width="100px" style="border-radius: 50%;" alt="CarolinaFariaCassaro"/>
+      <a href="https://github.com/carolinacassaro">
+        <img src="https://github.com/carolinacassaro.png" width="100px" style="border-radius: 50%;" alt="carolinacassaro"/>
         <br/>
         <sub><b>Carolina Faria Cassaro</b></sub>
       </a>
       <br/>
-      <a href="https://github.com/CarolinaFariaCassaro">
-        <img src="https://img.shields.io/badge/CarolinaFariaCassaro-181717?style=flat-square&logo=github&logoColor=white"/>
+      <a href="https://github.com/carolinacassaro">
+        <img src="https://img.shields.io/badge/carolinacassaro-181717?style=flat-square&logo=github&logoColor=white"/>
       </a>
     </td>
     <td align="center">
@@ -478,9 +478,20 @@ O histórico de commits conta como o banco foi amadurecendo ao longo do semestre
         <img src="https://img.shields.io/badge/Guilherme--Bettio-181717?style=flat-square&logo=github&logoColor=white"/>
       </a>
     </td>
+    <td align="center">
+      <a href="https://github.com/Gabriel-Kulik">
+        <img src="https://github.com/Gabriel-Kulik.png" width="100px" style="border-radius: 50%;" alt="Gabriel-Kulik"/>
+        <br/>
+        <sub><b>Gabriel Kulik</b></sub>
+      </a>
+      <br/>
+      <a href="https://github.com/Gabriel-Kulik">
+        <img src="https://img.shields.io/badge/Gabriel--Kulik-181717?style=flat-square&logo=github&logoColor=white"/>
+      </a>
+    </td>
   </tr>
 </table>
 
-*Feito com 💙 na PUCPR*
+*Feito com muita dedicação ⚙️*
 
 </div>
