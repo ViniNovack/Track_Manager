@@ -2,6 +2,14 @@
 
 > *"Todo voo que decola começa com um dado no lugar certo."*
 
+<p align="center">
+  <a href="https://youtu.be/SHNs-UjQ6VQ">
+    <img src="https://img.youtube.com/vi/SHNs-UjQ6VQ/maxresdefault.jpg" alt="Assista à demonstração do Track Manager no YouTube" width="100%"/>
+  </a>
+  <br/>
+  <a href="https://youtu.be/SHNs-UjQ6VQ">▶️ <b>Assista à demonstração do projeto</b></a>
+</p>
+
 Um **banco de dados relacional completo para gerenciar a infraestrutura e as operações de um aeroporto**, inspirado no Aeroporto Internacional Afonso Pena, em Curitiba. O projeto percorre todo o ciclo de vida de um banco, da modelagem conceitual e lógica até a implementação em **MySQL**, passando por dados de teste, views, consultas analíticas, transações, controle de acesso, política de backup e otimização com índices.
 
 ---
